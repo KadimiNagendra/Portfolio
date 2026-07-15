@@ -65,8 +65,8 @@ const Header: React.FC = () => {
     <header className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 dark:bg-slate-900/90 backdrop-blur-sm shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
-          <a href="#home" className="text-2xl font-bold text-slate-800 dark:text-white transition-colors">
-            Portfolio<span className="text-blue-500">.</span>
+          <a href="#home" className="text-2xl font-bold text-slate-800 dark:text-white transition-colors tracking-tight">
+            Kadimi Vijaya Nagendra<span className="text-blue-500 font-extrabold animate-pulse">.</span>
           </a>
           
           <div className="hidden md:flex items-center space-x-8">

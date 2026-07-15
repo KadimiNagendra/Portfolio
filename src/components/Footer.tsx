@@ -20,8 +20,8 @@ const Footer: React.FC = () => {
             transition={{ duration: 0.3 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-2xl font-bold mb-2">Portfolio<span className="text-blue-500">.</span></h2>
-            <p className="text-slate-400">Full Stack AI Engineer</p>
+            <h2 className="text-2xl font-bold mb-2">Kadimi Vijaya Nagendra<span className="text-blue-500">.</span></h2>
+            <p className="text-slate-400 text-sm">Cloud, DevOps & Full Stack AI Engineer</p>
           </motion.div>
 
           <motion.div
@@ -47,8 +47,8 @@ const Footer: React.FC = () => {
           transition={{ duration: 0.3, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          <p className="text-slate-400">
-            © {new Date().getFullYear()} Nagendra. All rights reserved.
+          <p className="text-slate-400 text-sm">
+            © {new Date().getFullYear()} Kadimi Vijaya Nagendra. All rights reserved.
           </p>
         </motion.div>
       </div>
