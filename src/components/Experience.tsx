@@ -37,34 +37,6 @@ const Experience: React.FC = () => {
       type: 'work'
     },
     {
-      title: 'Software Engineer',
-      company: 'DLV Software Pvt Ltd',
-      location: 'Hyderabad, India',
-      period: 'February 2024 - December 2024',
-      description: [
-        'Developed cloud-native backend applications and REST APIs using Java, Spring Boot, and Python, consumed by React-based frontend applications.',
-        'Designed scalable AI microservices integrating Amazon Bedrock and Large Language Models, and built semantic search applications using embeddings and vector databases.',
-        'Implemented Retrieval-Augmented Generation (RAG) pipelines using LangChain and automated deployments using Docker, Kubernetes, Terraform, and GitHub Actions.',
-        'Designed secure cloud environments using IAM roles, encryption, and access policies, and integrated PostgreSQL and MongoDB databases for intelligent information retrieval.',
-        'Optimized application performance through caching, indexing, and asynchronous processing, and authored operational documentation and deployment runbooks.'
-      ],
-      skills: ['Java', 'Spring Boot', 'Python', 'React.js', 'Amazon Bedrock', 'LangChain', 'Terraform', 'Docker', 'Kubernetes', 'PostgreSQL', 'MongoDB'],
-      type: 'work'
-    },
-    {
-      title: 'Associate',
-      company: 'Tech Mahindra',
-      location: 'Visakhapatnam, India',
-      period: 'September 2023 - January 2024',
-      description: [
-        'Supported production applications for enterprise clients, contributing to a 30 percent improvement in application uptime and SLA compliance.',
-        'Performed application troubleshooting, log analysis, and root cause investigation, improving incident management efficiency by 30 percent and reducing average resolution time by 40 percent.',
-        'Coordinated with engineering teams during production incidents, reducing incident impact by 20 percent, while maintaining incident documentation across rotational shifts.'
-      ],
-      skills: ['Troubleshooting', 'Log Analysis', 'Root Cause Analysis (RCA)', 'Incident Management', 'Production Support'],
-      type: 'work'
-    },
-    {
       title: 'Bachelor of Technology (B.Tech) in Computer Science & Engineering',
       company: "Avanthi's St. Theressa Institute of Engineering and Technology",
       location: 'Vizianagaram, India',
