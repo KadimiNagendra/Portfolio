@@ -47,7 +47,7 @@ const About: React.FC = () => {
             </h3>
 
             <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-6 leading-relaxed">
-              I am a Software Engineer with 3+ years of experience specializing in building enterprise cloud-native applications across the full stack and production AI solutions. I have a proven track record of moving AI proof-of-concept projects into secure, observable, and highly reliable production environments.
+              I am a Software Engineer with 2+ years of experience specializing in building enterprise cloud-native applications across the full stack and production AI solutions. I have a proven track record of moving AI proof-of-concept projects into secure, observable, and highly reliable production environments.
             </p>
 
             <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-8 leading-relaxed">
